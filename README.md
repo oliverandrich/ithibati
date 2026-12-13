@@ -1,5 +1,9 @@
 # Ithibati
 
+> [!NOTE]
+> This project is archived and no longer maintained.
+> [Focusing Again](https://someonewho.codes/focusing-again/) gives the reason.
+
 ![Ithibati](assets/logo.png)
 
 Passkey authentication for Elixir applications: accounts, WebAuthn credentials, recovery codes
